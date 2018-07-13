@@ -3,6 +3,6 @@
 Here you will find various useful information used for documenting the development of the Swiss Data Cube.
 
 * Data publication using [GeoServer](http://www.geoserver.org)
-* * How to publish raster time-series?
+* * [How to publish raster time-series](Raster-Time-Series-publication)?
 * * How to configure GeoServer with EO extensions
 * Extent of Switzerland
