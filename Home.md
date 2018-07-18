@@ -6,3 +6,4 @@ Here you will find various useful information used for documenting the developme
   * [How to publish raster time-series](Raster-Time-Series-publication)?
   * [How to configure GeoServer with EO extensions](GeoServer-EO-extensions)?
 * Extent of [Switzerland](Switzerland-Extent)
+* [Swiss Data Cube Viewer](SDC-Viewer)
