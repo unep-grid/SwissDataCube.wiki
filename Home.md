@@ -8,4 +8,4 @@ Here you will find various useful information used for documenting the developme
 * Extent of [Switzerland](Switzerland-Extent)
 * [Swiss Data Cube Viewer](SDC-Viewer)
 * SDC algorithms
-  * [easy_map]easy_map
+  * [easy_map] easy_map
