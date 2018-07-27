@@ -9,3 +9,4 @@ Here you will find various useful information used for documenting the developme
 * [Swiss Data Cube Viewer](SDC-Viewer)
 * SDC algorithms
   * [easy_map](easy_map) function
+  * [easy_export](easy_export) function
