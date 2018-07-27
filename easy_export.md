@@ -11,6 +11,6 @@ As exporting xarray.Dataset can create complexe files (3 bands red, green and bl
 
 **_Geotiff are easier to load on QGIS (as netcdf loose CRS information and each bands need to be manually selected)_**
 
-If you have credentials for the Swiss Data Cube, you can play with a demo script at [http://sdc.unepgrid.ch:8080/notebooks/demo_FUN_easy_export.ipynb)
+If you have credentials for the Swiss Data Cube, you can play with a demo script at [http://sdc.unepgrid.ch:8080/notebooks/demo_FUN_easy_export.ipynb](http://sdc.unepgrid.ch:8080/notebooks/demo_FUN_easy_export.ipynb#)
 
 The code and the demo jupyter notebook script can be found [here](https://github.com/GRIDgva/SwissDataCube/tree/master/notebooks)
