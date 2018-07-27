@@ -1,7 +1,3 @@
-# easy\_map function
-
-*****
-
 Plotting map from xarray is not straight forward as the function to use vary depending on the type of array to plot. Moreover some function plot square shape without keeping the same resolution on x and y.
 
 The easy_map function try to facilitate this issues by automatically defining the orientation (portait or landscape) of the figure.
