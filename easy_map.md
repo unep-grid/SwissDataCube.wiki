@@ -8,4 +8,4 @@ Plotting map from xarray is not straight forward as the function to use vary dep
 
 The easy_map function try to facilitate this issues by automatically defining the orientation (portait or landscape) of the figure.
 
-![](../../../../../blob/master/notebooks/diagrams/documentation/landscape_water_demo.png)
+![](../../blob/master/notebooks/diagrams/documentation/landscape_water_demo.png)
