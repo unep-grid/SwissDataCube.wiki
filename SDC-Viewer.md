@@ -18,6 +18,7 @@ The Swiss Data Cube Viewer is a web-based front-end allowing to interact with EO
 # How to adapt the code?
 - Modify the layout: edit the [index.html](https://github.com/GRIDgva/SwissDataCube/blob/master/viewer/index.html) file
 - Modify the content or add new functionalities: edit the [assets/js/app.js](https://github.com/GRIDgva/SwissDataCube/blob/master/viewer/assets/js/app.js) file
+- Modify the config file: edit [config.js](https://github.com/GRIDgva/SwissDataCube/blob/master/viewer/config.js) file
 - Add a Leaflet plugin: [leaflet/plugin](https://github.com/GRIDgva/SwissDataCube/tree/master/viewer/leaflet/plugin) folder
 
 # Data publication backend
