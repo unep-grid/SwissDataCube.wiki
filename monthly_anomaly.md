@@ -21,7 +21,7 @@ This script allows user to compute anomaly on a selected month and year using th
 
 For example using **cat_band = 'slc'** with **keep_cats = [4]** will compute the anomaly on pixel classified as vegetated only (see below figure with French Geoportail Ortophoto as a background).
 
-![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/ s2_monthly_anomaly_veg_only.png)
+![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/s2_monthly_anomaly_veg_only.png)
 
 For more details see *Configuration* section and *expr_anom* function below
 
