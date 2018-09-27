@@ -39,6 +39,6 @@ Outputs are available as
 
 ![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/monthy_anomaly_output.png)
 
-If you have credentials for the Swiss Data Cube, you can play with a demo script at [http://sdc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb](http://sdc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb)
+If you have credentials for the Swiss Data Cube, you can play with a demo script at [http://calc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb](http://calc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb)
 
 The code and the demo jupyter notebook script can be found [here](https://github.com/GRIDgva/SwissDataCube/tree/master/notebooks)
