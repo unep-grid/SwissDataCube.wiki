@@ -4,7 +4,7 @@ This script allows user to compute anomaly on a selected month and year using th
 1. Apply a mask
 1. Apply mathematical expression to all dates & calculate mean (to be used as baseline)
 1. Extract selected year & calculate mean
-1. Calculate anomaly as in CEOS example ((baseline - selected) / baseline)
+1. Calculate anomaly the inverse way of CEOS example ((selected - baseline) / baseline)
 1. Compute quality and add it to dataset_out
 
 ### Main input parameters:
