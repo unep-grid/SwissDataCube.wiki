@@ -8,7 +8,8 @@ Here you will find various useful information used for documenting the developme
 * Extent of [Switzerland](Switzerland-Extent)
 * [Swiss Data Cube Viewer](SDC-Viewer)
 * SDC algorithms
+  * [monit_sys](monit_sys) function
+  * [printandlog](printandlog) function
   * [easy_map](easy_map) function
   * [easy_export](easy_export) function
-  * [monit_sys](monit_sys) function
   * [monthy_anomaly](monthly_anomaly) script
