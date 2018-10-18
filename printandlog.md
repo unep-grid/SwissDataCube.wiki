@@ -9,8 +9,11 @@ The function has two options:
 ![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/printandlog_figure.png)
 
 If you have credentials for the Swiss Data Cube, you can play with a demo script at
+
 [http://calc.unepgrid.ch:8080/notebooks/demo_FUN_printandlog.ipynb](http://calc.unepgrid.ch:8080/notebooks/demo_FUN_printandlog.ipynb)
+
 or
+
 [http://sdc.unepgrid.ch:8080/notebooks/demo_FUN_printandlog.ipynb](http://sdc.unepgrid.ch:8080/notebooks/demo_FUN_printandlog.ipynb)
 
 The code and the demo jupyter notebook script can be found [here](https://github.com/GRIDgva/SwissDataCube/tree/master/notebooks)
