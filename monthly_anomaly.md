@@ -51,8 +51,11 @@ A *.COMPLETED* file will also be generated containing the processing time (see *
 Finally, if the **user_mail** parameter is filled, an email will be send containing the log file and the processing time.
 
 If you have credentials for the Swiss Data Cube, you can play with a demo script at
+
 [http://calc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb](http://calc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb)
+
 or
+
 [http://sdc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb](http://sdc.unepgrid.ch:8080/notebooks/monthly_anomaly.ipynb)
 
 The code and the demo jupyter notebook script can be found [here](https://github.com/GRIDgva/SwissDataCube/tree/master/notebooks)
