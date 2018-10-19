@@ -21,13 +21,13 @@ The following workflow is applied:
 - **logname**: log name (used by *printanlog* function)
 - **user_mail**: User mail (to be filled in the case the user need to be informed by email on process completion)
 
-![](diagrams/documentation/mask_bands_table.png)
+![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/mask_bands_table.png)
 
 For example
 - using **cat_band = 'slc'** with **keep_cats = [4]** with Sentinel 2 will compute the anomaly on pixel classified as vegetated only (see below figure with French Geoportail Ortophoto as a background).
 - using **cat_band = 'cf_mask'** with **keep_cats = [0]** with Landsat will compute the anomaly on pixel classified as clear only.
 
-![](diagrams/documentation/s2_monthly_anomaly_veg_only.png)
+![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/s2_monthly_anomaly_veg_only.png)
 
 For more details see *Configuration* section and *expr_anom* function below
 
@@ -36,7 +36,7 @@ For more details see *Configuration* section and *expr_anom* function below
 - Percentage of change (anomaly)
 - Output quality (percentage of pixel with data (through time) baseline * selected)
 
-![](diagrams/documentation/monthy_anomaly_figures.png)
+![](https://github.com/GRIDgva/SwissDataCube/blob/master/notebooks/diagrams/documentation/monthy_anomaly_figures.png)
 
 Outputs are available as
 
