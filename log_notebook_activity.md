@@ -38,3 +38,5 @@ If you have credentials for the Swiss Data Cube, you can play with a demo script
 or
 
 [http://sdc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb](http://sdc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb)
+
+The code and the demo jupyter notebook script can be found [here](https://github.com/GRIDgva/SwissDataCube/tree/master/notebooks)
