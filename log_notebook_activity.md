@@ -1,4 +1,4 @@
-This script shows how to implement [**__printandlog__**](demo_FUN_printandlog.ipynb) function, using the notebook name as log name. To do to so it relies on a javascript file (described below) stored in *~/.jupyter/custom/custom.js* and the following cell.
+This script shows how to implement [**__printandlog__**](https://github.com/GRIDgva/SwissDataCube/wiki/printandlog) function, using the notebook name as log name. To do to so it relies on a javascript file (described below) stored in *~/.jupyter/custom/custom.js* and the following cell.
 
 As the connection Python <-> javascript is quite bugged, the following script is a first attempt to intercept all potential situation... uncussesfully.
 
@@ -30,3 +30,11 @@ Jupyter.notebook.events.one('set_dirty.Notebook', () => {
 
 ```
 Once the *custom.js* file created you need to restart Jupyter.
+
+If you have credentials for the Swiss Data Cube, you can play with a demo script at
+
+[http://calc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb](http://calc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb)
+
+or
+
+[http://sdc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb](http://sdc.unepgrid.ch:8080/notebooks/log_notebook_activity.ipynb)
