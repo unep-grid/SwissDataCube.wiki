@@ -8,7 +8,7 @@ Here you will find various useful information used for documenting the developme
 * Extent of [Switzerland](Switzerland-Extent)
 * [Swiss Data Cube Viewer](SDC-Viewer)
 * SDC installation
-  * [gsutil with CRC mode](gsutil_crc)
+  * [gsutil with CRC mode](gsutil-with-CRC-mode)
 * SDC algorithms
   * [draw_map](draw_map) function
   * [easy_map](easy_map) function
