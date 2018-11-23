@@ -7,6 +7,8 @@ Here you will find various useful information used for documenting the developme
   * [How to configure GeoServer with EO extensions](GeoServer-EO-extensions)?
 * Extent of [Switzerland](Switzerland-Extent)
 * [Swiss Data Cube Viewer](SDC-Viewer)
+* SDC installation
+  * [gsutil with CRC mode](gsutil_crc)
 * SDC algorithms
   * [draw_map](draw_map) function
   * [easy_map](easy_map) function
